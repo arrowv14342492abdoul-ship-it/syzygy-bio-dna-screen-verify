@@ -1,0 +1,66 @@
+{
+  "name": "@syzygy-pqc/bio-dna-screen-verify",
+  "version": "1.0.0",
+  "description": "Apache-2.0 €0 Forever offline CLI, GitHub Action & ESM verifier (20 deterministic fail-closed rules BIO-01..20) for California AB 1864 (Jan 1, 2027), White House NSTM-6, IGSC v3.1, EU Dual-Use (EU) 2021/821, post-quantum LPN VOLE-PSI/RB-OKVS 50-nt blinded screening (100% synthetic non-biological sentinel k-mers only), directed overlap-graph split-order stitching, and benchtop DNA synthesizer ML-DSA-87 clearance + 10-year SLH-DSA-256s audit logs via @noble/post-quantum.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Syzygy Holdings B.V. (Standalone EU Entity) & Syzygy Defense, Inc. (Standalone US Entity)",
+  "homepage": "https://syzygy-pqc.eu/?bioshield=demo",
+  "bugs": {
+    "url": "https://github.com/arrowv14342492abdoul-ship-it/syzygy-bio-dna-screen-verify/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arrowv14342492abdoul-ship-it/syzygy-bio-dna-screen-verify.git"
+  },
+  "bin": {
+    "syzygy-bio-verify": "bin/bio-verify.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "dist/",
+    "src/",
+    "action.yml",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/bio-verify.test.mjs",
+    "selftest": "node bin/bio-verify.mjs --self-test",
+    "self-test": "node bin/bio-verify.mjs --self-test"
+  },
+  "keywords": [
+    "biosecurity",
+    "dna-synthesis-screening",
+    "ca-ab-1864",
+    "nstm-6",
+    "igsc-v3-1",
+    "ibbis",
+    "vole-psi",
+    "okvs",
+    "split-order-detection",
+    "benchtop-synthesizer-kyc",
+    "post-quantum-cryptography",
+    "ml-kem-1024",
+    "ml-dsa-87",
+    "slh-dsa-256s",
+    "sarif",
+    "cyclonedx"
+  ],
+  "dependencies": {
+    "@noble/post-quantum": "^0.8.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

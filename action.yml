@@ -1,0 +1,36 @@
+name: 'SYZYGY Bio-Shield — CA AB 1864, NSTM-6, IGSC v3.1 & VOLE-PSI DNA Screening Verifier (20 Rules)'
+description: 'Apache-2.0 offline 20-rule verifier (BIO-01..20, synthetic sentinel k-mers only, 1 runtime dep @noble/post-quantum) with real FIPS 203/204/205 verification, OASIS SARIF 2.1.0 & CycloneDX 1.6 CBOM.'
+author: 'Syzygy Holdings B.V.'
+branding:
+  icon: 'shield'
+  color: 'green'
+
+inputs:
+  bundle:
+    description: 'Path to JSON Bio-Shield screening compliance bundle (omit to run built-in 20-rule synthetic sentinel golden self-test)'
+    required: false
+    default: ''
+  profile:
+    description: 'Audit profile: all | statute | vole_psi | split_order | benchtop'
+    required: false
+    default: 'all'
+  strict:
+    description: 'Treat advisory MEDIUM warnings as exit code 2 (true/false)'
+    required: false
+    default: 'false'
+  sarif-out:
+    description: 'Optional path to write OASIS SARIF 2.1.0 output'
+    required: false
+    default: ''
+  cbom-out:
+    description: 'Optional path to write dynamic OWASP CycloneDX 1.6 CBOM output'
+    required: false
+    default: ''
+  license:
+    description: 'Optional base64 or path to offline ML-DSA-87 .syzygy-lic.json Pro/Trial license'
+    required: false
+    default: ''
+
+runs:
+  using: 'node24'
+  main: 'dist/action.mjs'
